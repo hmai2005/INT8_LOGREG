@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.Xil/
+*.jou
+*.log
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+.metadata/
+Debug/
+Release/
